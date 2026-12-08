@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  Computer Science student at Zarqa University · Amman, Jordan
+  Amman, Jordan
 </p>
 
 <p align="center">
@@ -11,19 +11,54 @@
   <a href="https://sanfoor.me/"><img src="https://img.shields.io/badge/Visit_Sanfoor-0E766D?style=for-the-badge" alt="Visit Sanfoor"></a>
 </p>
 
+## About me
+
+I build and ship web and mobile apps, from designing the interface and APIs to deploying the product. I'm studying Computer Science at Zarqa University, and my work includes academic tools, bilingual websites, and AI assistants.
+
 ## Selected projects
 
-- **Sanfoor** — AI academic advisor for university students in Jordan, with a course registration simulator and a RAG assistant.
-- **ScratchStack** — Bilingual company website with Arabic RTL support and a Payload CMS dashboard.
-- **AV-HR** — HR management platform with an AI assistant.
-- **Midani** — Mobile platform that matches students with field training opportunities.
+### [Sanfoor](https://sanfoor.me/) · AI academic advisor
+
+I founded Sanfoor and piloted it with university students in Jordan. Students can explore course prerequisites, simulate registration, and ask an AI assistant for academic guidance.
+
+*Laravel · React · PostgreSQL · RAG*
+
+### ScratchStack · Bilingual company website
+
+I built a bilingual site with an Arabic right-to-left layout, a Payload CMS dashboard, and automated workflows for contact and job applications.
+
+*Next.js · TypeScript · Payload CMS · PostgreSQL*
+
+### AV-HR · HR management platform
+
+I built tools for GPS attendance, payroll, and leave management, alongside a dashboard and an AI assistant for HR.
+
+*Laravel · React · RAG*
+
+### Midani · Field training platform
+
+I worked on the mobile app and backend that connect students, companies, and supervisors for field training, with placement matching and assessments.
+
+*Flutter · Riverpod · Laravel API · MySQL*
+
+<details>
+<summary><strong>More projects</strong></summary>
+
+- **[Sirius Gym Store](https://github.com/Khabbas04/gym-store-pro)** · Fitness e-commerce with wishlists, product reviews, and admin moderation. [Live demo](https://siruis.vercel.app/)
+- **Rukhsati** · Driving lesson booking, practice exams, and progress tracking.
+- **IT Portal** · Course schedule recommendations and prerequisite maps for IT students.
+- **Kollia** · E-learning platform with video lessons, interactive quizzes, and progress tracking.
+
+</details>
 
 ## Experience
 
-- **AI Engineer · MENADevs** — LLM evaluation and code review.
-- **IT Systems Trainee · Zarqa University** — Networking and Oracle APEX.
+- **AI Engineer · MENADevs** — Evaluated language-model outputs on coding tasks, reviewed pull request diffs, and refined generated code.
+- **IT Systems Trainee · Zarqa University** — Built database-backed apps in Oracle APEX and worked on networking and hardware troubleshooting at the university's Computer Center.
 
 ## Tech stack
+
+**Web & mobile**
 
 <p>
   <img src="https://img.shields.io/badge/Laravel-B92D42?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel">
@@ -32,9 +67,21 @@
   <img src="https://img.shields.io/badge/Node.js-2E6848?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/TypeScript-2459AC?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Flutter-2359A5?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
+</p>
+
+**Data & AI**
+
+<p>
   <img src="https://img.shields.io/badge/PostgreSQL-3F4F91?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/MySQL-725419?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Python-6245A0?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-12655B?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
 </p>
 
-🏆 **First place, NextGen AI Hackathon** · ITAIF, 2026
+**Testing & deployment** · Playwright, Vitest, Docker, Cloudflare
+
+## Awards & certifications
+
+- 🏆 **First place, NextGen AI Hackathon** · ITAIF, 2026
+- **Full Stack Web Development** · Al Hussein Technical University, 2026
+- **Business Automation & AI Agents** · Oxford College of International Studies, 2026
