@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/asem-alkhabbas/"><img src="https://img.shields.io/badge/LinkedIn-2459AC?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://sanfoor.me/"><img src="https://img.shields.io/badge/Visit_Sanfoor-0E766D?style=for-the-badge" alt="Visit Sanfoor"></a>
+  <a href="https://jakrini.me/"><img src="https://img.shields.io/badge/Play_Jakrini-6245A0?style=for-the-badge" alt="Play Jakrini"></a>
 </p>
 
 ## About me
@@ -17,35 +18,39 @@ I build and ship web and mobile apps, from designing the interface and APIs to d
 
 ## Selected projects
 
-### [Sanfoor](https://sanfoor.me/) · AI academic advisor
+### Live products
 
-I founded Sanfoor and piloted it with university students in Jordan. Students can explore course prerequisites, simulate registration, and ask an AI assistant for academic guidance.
+#### [Sanfoor](https://sanfoor.me/) · AI academic advisor
 
-*Laravel · React · PostgreSQL · RAG*
+I founded Sanfoor and piloted it with university students in Jordan. Students can explore course prerequisites, simulate registration, and get guidance from a RAG-powered assistant.
 
-### [Jakrini](https://jakrini.me/) · Arabic multiplayer games
+`Laravel` · `React` · `Inertia.js` · `PostgreSQL`
+
+#### [Jakrini](https://jakrini.me/) · Arabic multiplayer games
 
 I built a platform where friends and families can create or join rooms and play classic party games like Mafia together in real time.
 
-*Next.js · NestJS · Socket.IO · PostgreSQL*
+`Next.js` · `NestJS` · `Socket.IO` · `Zustand` · `PostgreSQL`
 
-### ScratchStack · Bilingual company website
+### Web & mobile projects
+
+#### ScratchStack · Bilingual company website
 
 I built a bilingual site with an Arabic right-to-left layout, a Payload CMS dashboard, and automated workflows for contact and job applications.
 
-*Next.js · TypeScript · Payload CMS · PostgreSQL*
+`Next.js` · `Payload CMS` · `Tailwind CSS` · `Playwright` · `Vitest`
 
-### AV-HR · HR management platform
+#### AV-HR · HR management platform
 
-I built tools for GPS attendance, payroll, and leave management, alongside a dashboard and an AI assistant for HR.
+I built tools for GPS attendance, payroll, and leave management, alongside an analytics dashboard and a RAG-powered HR assistant.
 
-*Laravel · React · RAG*
+`Laravel` · `React` · `Recharts`
 
-### Midani · Field training platform
+#### Midani · Field training platform
 
 I worked on the mobile app and backend that connect students, companies, and supervisors for field training, with placement matching and assessments.
 
-*Flutter · Riverpod · Laravel API · MySQL*
+`Flutter` · `Riverpod` · `Laravel API` · `MySQL`
 
 <details>
 <summary><strong>More projects</strong></summary>
@@ -62,17 +67,28 @@ I worked on the mobile app and backend that connect students, companies, and sup
 - **AI Engineer · MENADevs** — Evaluated language-model outputs on coding tasks, reviewed pull request diffs, and refined generated code.
 - **IT Systems Trainee · Zarqa University** — Built database-backed apps in Oracle APEX and worked on networking and hardware troubleshooting at the university's Computer Center.
 
-## Tech stack
+## Tech stack & libraries
 
-**Web & mobile**
+**Web, APIs & mobile**
 
 <p>
   <img src="https://img.shields.io/badge/Laravel-B92D42?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel">
   <img src="https://img.shields.io/badge/React-20546A?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React">
   <img src="https://img.shields.io/badge/Next.js-263149?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/NestJS-B92D42?style=flat-square&amp;logo=nestjs&amp;logoColor=white" alt="NestJS">
   <img src="https://img.shields.io/badge/Node.js-2E6848?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/TypeScript-2459AC?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Flutter-2359A5?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
+</p>
+
+**UI, state & real-time libraries**
+
+<p>
+  <img src="https://img.shields.io/badge/Framer_Motion-6245A0?style=flat-square" alt="Framer Motion">
+  <img src="https://img.shields.io/badge/Recharts-6245A0?style=flat-square" alt="Recharts">
+  <img src="https://img.shields.io/badge/Zustand-2459AC?style=flat-square" alt="Zustand">
+  <img src="https://img.shields.io/badge/Riverpod-2459AC?style=flat-square" alt="Riverpod">
+  <img src="https://img.shields.io/badge/Socket.IO-0E766D?style=flat-square&amp;logo=socketdotio&amp;logoColor=white" alt="Socket.IO">
 </p>
 
 **Data & AI**
