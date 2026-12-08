@@ -23,6 +23,12 @@ I founded Sanfoor and piloted it with university students in Jordan. Students ca
 
 *Laravel · React · PostgreSQL · RAG*
 
+### [Jakrini](https://jakrini.me/) · Arabic multiplayer games
+
+I built a platform where friends and families can create or join rooms and play classic party games like Mafia together in real time.
+
+*Next.js · NestJS · Socket.IO · PostgreSQL*
+
 ### ScratchStack · Bilingual company website
 
 I built a bilingual site with an Arabic right-to-left layout, a Payload CMS dashboard, and automated workflows for contact and job applications.
